@@ -1,0 +1,36 @@
+# --------------------------------------------------
+# Vivado Generated Files
+# --------------------------------------------------
+
+.Xil/
+.cache/
+.gen/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+# Vivado Logs
+*.jou
+*.log
+*.str
+
+# Simulation Files
+*.wdb
+*.pb
+*.vcd
+
+# Temporary Files
+*.tmp
+*.backup
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Python Cache (if any scripts are added later)
+__pycache__/
+*.pyc
